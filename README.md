@@ -47,6 +47,3 @@ Visit me on [my website](https://reyniel26.github.io/).
 
 <hr>
 
-Number of visits: <br>
-![Visitor Count](https://profile-counter.glitch.me/reyniel26/count.svg)
-
